@@ -1,0 +1,23 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Data, patient scans, masks, and large outputs (never commit patient MRI data)
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+data/
+runs/
+outputs/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
